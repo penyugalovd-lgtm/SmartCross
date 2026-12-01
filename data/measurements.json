@@ -1,0 +1,50 @@
+{
+  "reduction_vs_fixed": {
+    "balanced/actuated": 0.20533854844381416,
+    "balanced/webster": -0.23225871883744098,
+    "balanced/adaptive": 0.20723702322053827,
+    "night/actuated": 0.4095989671997574,
+    "night/webster": 0.1935035398210947,
+    "night/adaptive": 0.3708035361107125,
+    "ns_peak/actuated": 0.7318923932544934,
+    "ns_peak/webster": 0.6438020514115705,
+    "ns_peak/adaptive": 0.7330827813264503,
+    "ew_skew/actuated": 0.6274497982635943,
+    "ew_skew/webster": 0.4163975293764426,
+    "ew_skew/adaptive": 0.6236086057355361,
+    "rush_day/actuated": 0.6053660518088588,
+    "rush_day/webster": 0.3476318445917185,
+    "rush_day/adaptive": 0.6028993977394069,
+    "overload/actuated": 0.3524196718345718,
+    "overload/webster": 0.32081261013154017,
+    "overload/adaptive": 0.3292213119546644
+  },
+  "mean_reduction_normal": {
+    "actuated": 0.5159291517941036,
+    "webster": 0.2738152492726771,
+    "adaptive": 0.5075262688265288
+  },
+  "sim_speedup": 105230.54234871302,
+  "replan_ms_max": 0.0071999384090304375,
+  "replan_ms_mean": 0.004229263584243088,
+  "replans": 82,
+  "conflict_steps_checked": 172800,
+  "conflict_violations": 0,
+  "detector_failure": {
+    "fixed": 45.570240796832984,
+    "adaptive_all_detectors_failed": 45.570240796832984
+  },
+  "adaptation_time_s": {
+    "mean": 292.6666666666667,
+    "max": 647.5,
+    "n": 9
+  },
+  "fano_factor": 0.9866328266521187,
+  "ashby": {
+    "V_env": 1280,
+    "V_fixed": 1,
+    "V_adaptive_plans": 1713,
+    "bits_env": 10.321928094887362,
+    "bits_adaptive": 10.742309436084
+  }
+}
