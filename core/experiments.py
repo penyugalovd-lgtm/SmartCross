@@ -1,8 +1,3 @@
-"""Воспроизводимые эксперименты: сравнение регуляторов по сценариям, несколько прогонов.
-
-Запуск:  python -m core.experiments            → data/results.csv и таблица в консоли
-Все числа в отчётах (П2, П4, П5, П6) берутся отсюда, а не придумываются.
-"""
 import csv
 import statistics as st
 from pathlib import Path

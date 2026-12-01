@@ -1,4 +1,4 @@
-"""Линейные графики на QtCharts (пакет PyQt6-Charts). Если пакета нет — показывается подсказка."""
+"""Линейные графики на QtCharts (пакет PyQt6-Charts)."""
 import math
 
 from PyQt6.QtCore import QPointF, Qt
