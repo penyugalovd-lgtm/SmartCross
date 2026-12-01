@@ -3,7 +3,8 @@
 Имитационная модель перекрёстка (4 подхода, 2 фазы), 4 регулятора светофора и GUI на PyQt6 (разметка — Qt Designer).
 
 ## Установка и запуск (из корня проекта)
-    py -m venv .venv && .venv\Scripts\activate
+    py -m venv .venv 
+    .venv\Scripts\activate
     py -m pip install -r requirements.txt
     py main.py
 
